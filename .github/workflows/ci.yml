@@ -1,4 +1,4 @@
-name: ci
+name: Vérification du cas — détection ambiguë
 
 on:
   push:
